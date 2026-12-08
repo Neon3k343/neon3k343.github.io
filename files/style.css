@@ -5,18 +5,30 @@ body{
 	font:18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 	color:#444
 }
+
 h1,h2,h3{
 	line-height:1.2
 }
+
 @media (prefers-color-scheme: dark){
 	body{
-		color:#c9d1d9;background:#0d1117
+		color:#c9d1d9;
+		background: transparent !important;
+		/*background:#0d1117*/
 	}
 	a:link{color:#58a6ff}
 	a:visited{color:#8e96f0}
 }
-.squircle {
-  border-radius: 32px;
-  /* Shorthand for superellipse(2) */
-  corner-shape: squircle; 
+
+.card {
+  /* Fallback for browsers without corner-shape support */
+  border-radius: 20px;
+}
+
+@supports (corner-shape: squircle) {
+  .card {
+    corner-shape: squircle;
+    /* Multiply radius by 2 to match the visual footprint of standard rounding */
+    border-radius: 40px; 
+  }
 }
