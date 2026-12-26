@@ -1,16 +1,85 @@
 <!DOCTYPE html>
-<html lang="en" data-darkreader-mode="dynamic" data-darkreader-scheme="dark" data-darkreader-proxy-injected="true"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-<title>Neon3k's Portfolio</title>
-<link rel="stylesheet" href="./files/style.css"><style class="darkreader darkreader--sync" media="screen"></style>
-<link rel="stylesheet" href="./files/colors.css">
-
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Neon3k's Portfolio</title>
+	<link rel="stylesheet" href="./files/style.css">
+</head>
 <body>
-	<header style="display: flex; align-items: center; gap: 1.2rem;">
-		<img src="./files/pfp.jpeg" alt="Profile picture" style="width: 128px; height: 128px; border-radius: 50%; object-fit: cover; border: solid; border-color: var(--yellowish);">
-    	<h1 id="title">Welcome to my <span class="yellowish">website!</span></h1>
+
+	<!-- dark/light toggle (CSS only, no JS) -->
+	<input type="checkbox" id="theme-toggle" class="theme-toggle">
+	<label for="theme-toggle" class="theme-button" title="Toggle dark mode">🌓</label>
+
+	<header>
+		<picture>
+  			<source srcset="./files/jxl/pfp.jxl" type="image/jxl">
+			<img src="./files/jpg/pfp.jpg" alt="Profile picture" class="pfp">
+		</picture>
+		<h1>Neon3k</h1>
+		<p>i make apps.</p>
 	</header>
 
 	<hr>
 
+	<!-- ============ APP 1 ============ -->
+	<section>
+		<h1>P3</h1> <!-- TODO: replace with your app's name -->
+		<p>A tiny, focused tool for previewing Display P3 colors - on iPhone, iPad, and Mac.</p>
+		<div class="screenshots">
+			<picture>
+  				<source srcset="./files/jxl/p3/list.jxl" type="image/jxl">
+				 <img src="./files/webp/p3-list.webp" alt="Main screen of the app P3">
+			</picture>
+
+			<picture>
+  				<source srcset="./files/jxl/p3/main.jxl" type="image/jxl">
+				 <img src="./files/webp/p3/main.webp" alt="Main screen of the app P3">
+			</picture>
+
+			<picture>
+  				<source srcset="./files/jxl/p3/detail.jxl" type="image/jxl">
+				 <img src="./files/webp/p3/detail.webp" alt="Main screen of the app P3">
+			</picture>
+		</div>
+	</section>
+
+	<hr>
+
+	<!-- ============ APP 2 ============ -->
+	<section>
+		<h1>root2</h1> <!-- TODO: replace with your app's name -->
+		<p>One very short description of this app goes here.</p>
+		<div class="screenshots">
+			<picture>
+  				<source srcset="./files/jxl/p3-list.jxl" type="image/jxl">
+				 <img src="./files/jpg/p3/list.jpg" alt="Main screen of the app P3">
+			</picture>
+
+			<picture>
+  				<source srcset="./files/jxl/p3/main.jxl" type="image/jxl">
+				 <img src="./files/jpg/p3/main.jpg" alt="Main screen of the app P3">
+			</picture>
+
+			<picture>
+  				<source srcset="./files/jxl/p3/main.jxl" type="image/jxl">
+				 <img src="./files/jpg/p3/main.jpg" alt="Main screen of the app P3">
+			</picture>
+		</div>
+	</section>
+
+	<hr>
+
+	<!-- ============ LINKS ============ -->
+	<footer>
+		<h2>Links</h2>
+		<ul>
+			<li><a href="https://github.com/neon3k343">GitHub</a></li>      <!-- TODO: replace -->
+			<li><a href="https://twitter.com/hubert_greszta">Twitter</a></li>      <!-- TODO: replace -->
+			<li><a href="mailto:hubert@poke.com">Email</a></li>          <!-- TODO: replace -->
+		</ul>
+	</footer>
+
 </body>
+</html>

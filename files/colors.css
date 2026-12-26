@@ -73,6 +73,7 @@
 .border--green { border-color: #2ECC40; }
 .border--lime { border-color: #01FF70; }
 .border--yellow { border-color: #FFDC00; }
+.border--yellowish { border-color: #FC0; }
 .border--orange { border-color: #FF851B; }
 .border--red { border-color: #FF4136; }
 .border--fuchsia { border-color: #F012BE; }
@@ -122,4 +123,5 @@
 
 @supports (color: color(display-p3 1 1 1)) {
   .yellowish { color: display-p3 1 0.8 0 };
+  .border--yellowish { border-color: display-p3 1 0.8 0 };
 }
